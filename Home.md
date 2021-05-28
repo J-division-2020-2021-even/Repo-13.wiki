@@ -1,6 +1,7 @@
-# Welcome to the repository of team 13!
+# PATTERN DRAWING BOT
+##  Welcome to the repository of team 13!
 
-#Team information
+###  Team information
 
 | Sl.no | Student Name | Roll number | USN |
 |-------|--------------|-------------|-----|
