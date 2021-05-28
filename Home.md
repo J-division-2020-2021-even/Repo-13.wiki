@@ -1,4 +1,4 @@
-# Welcome to the repository of team 14!
+# Welcome to the repository of team 13!
 
 #Team information
 
