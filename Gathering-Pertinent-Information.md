@@ -6,7 +6,7 @@ A robot simply means a machine controlled by a computer that is used to perform 
 ### What is a "Pattern Drawing Bot"?
 A pattern drawing bot is a robot that is capable of drawing various patterns according to the user. 
 
-### NEED STATEMENT
+### Need Statement
 In an art and craft supply store, there is a need for a machine that can draw different shapes and patterns.
 
 
