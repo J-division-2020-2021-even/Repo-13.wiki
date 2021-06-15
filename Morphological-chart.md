@@ -5,5 +5,5 @@
 |2|Request for input||
 |3|
 |4|
-|5|
+|5|Drawing the pattern|(https://image.pushauction.com/0/0/961af1ac-3a7c-4b46-8f78-1e035a218304/012a78c3-7212-4138-9a7b-3c77585a075c.jpg)|
 |6|
