@@ -1,7 +1,7 @@
 ### MORPHOLOGICAL CHART
 |Sr. No.|Functions|1st mean|2nd mean|3rd mean|4th mean|
 |-------|---------|--------|--------|--------|--------|
-|1|Request for input|https://www.google.com/url?sa=i&url=http%3A%2F%2Fwww.dialightsignalsandcomponents.com%2FProduct%2FCategory%2FLED_Panel_Mount_Indicators_PMI&psig=AOvVaw1OCl5IQY7bqmY7pN2ANGIy&ust=1623846599364000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKjPjZPSmfECFQAAAAAdAAAAABAE|
+|1|Request for input|https://lh3.googleusercontent.com/proxy/KpZjx1Cxs7YFT6FZNSzQ-m6zdmYbxEOl_9wVyXxwDn55RXEogmfEryI3IvVxp-dVyZM_YHo7mDNAtV9YzmfVjy2wRbLF7FiI3bZpAOBuM1nAy9vOLcptsCJq8kz9Z2PoQ7C-NFFbHejgCMoxvrF88zrrv7xIwzmthHVmsw|
 |2|
 |3|
 |4|
